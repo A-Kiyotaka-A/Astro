@@ -1,0 +1,110 @@
+/* Minimal UI translations (English, French, Arabic + partial others). */
+window.I18N = {
+  en: {
+    newChat: 'New chat', myCreation: 'My creation', coder: 'Coder', projects: 'Projects', newProject: 'New project',
+    allChats: 'All chats', chat: 'Chat', agent: 'Agent', hero: 'What shall we do together?', placeholder: 'Ask Astro',
+    agentPlaceholder: 'A task for Astro', thinking: 'Thinking', search: 'Search', imageGen: 'Image generation',
+    webdev: 'Web dev', settings: 'Settings', general: 'General', usage: 'Usage', ui: 'User Interface', chats: 'Chats',
+    personalization: 'Personalization', account: 'Account', about: 'About', theme: 'Theme', system: 'System',
+    light: 'Light', dark: 'Dark', language: 'Language', voice: 'Voice', all: 'All', image: 'Image', video: 'Video',
+    document: 'Document', podcast: 'Podcast', searchChats: 'Search chats', send: 'Send', stop: 'Stop',
+    emptyCreations: 'No creations yet', emptyCreationsSub: 'Add your first creative work to build your collection',
+    coderHero: 'Build something with Astro', coderSub: 'Describe a website or app and Astro will code it live',
+    newChatInProject: 'New chat in project', editProject: 'Edit project', deleteProject: 'Delete project',
+    rename: 'Rename', delete: 'Delete', signOut: 'Sign out', copy: 'Copy', regenerate: 'Regenerate',
+    readAloud: 'Read aloud', like: 'Like', dislike: 'Dislike', saveDoc: 'Save as document', thoughtProcess: 'Thought process',
+    thinkingDone: 'Thought for a moment', sources: 'Sources', editAccount: 'Edit account', name: 'Name',
+    profilePicture: 'Profile picture', upload: 'Upload', remove: 'Remove', save: 'Save', cancel: 'Cancel',
+    passwordMgmt: 'Password management', resetPassword: 'Reset password', accountMgmt: 'Account management',
+    deleteAccount: 'Delete account', autoTitle: 'Auto-generate titles', autoCopy: 'Auto-copy response to clipboard',
+    pasteAsFile: 'Paste large text as file', memory: 'Memory', manage: 'Manage', savedMemories: 'Saved memories',
+    savedMemoriesDesc: 'Astro will save and reference memories in its responses.',
+    convHistory: 'Conversation history', convHistoryDesc: 'Astro will reference saved memory when generating responses.',
+    customize: 'Customize Astro', cookies: 'Manage cookies', advanced: 'Advanced', webExtraction: 'Web extraction',
+    webExtractionDesc: 'Designed to access a given link and extract, summarize or analyze specific content.',
+    exportChats: 'Export all chats', deleteChats: 'Delete all chats', messages: 'Messages', images: 'Images',
+    tokens: 'Tokens', memoriesEmpty: 'No saved memories yet', nickname: 'What should Astro call you?',
+    occupation: 'What do you do?', aboutYou: 'Anything else Astro should know about you?',
+    traits: 'What traits should Astro have?', extraInstructions: 'Additional instructions',
+    currentPassword: 'Current password', newPassword: 'New password', projectName: 'Project name',
+    projectInstructions: 'Project instructions', create: 'Create', confirm: 'Confirm',
+    deleteChatQ: 'Delete this chat?', deleteAccountQ: 'This permanently deletes your account, chats and creations. Continue?',
+    deleteAllChatsQ: 'Delete all chats? This cannot be undone.', copied: 'Copied', saved: 'Saved',
+    chatExport: 'Export chat', version: 'Version', aboutText: 'Astro is an AI assistant platform: chat, agent tasks, image generation, web development, documents and memory — all in one place.'
+  },
+  fr: {
+    newChat: 'Nouvelle conversation', myCreation: 'Ma création', coder: 'Coder', projects: 'Projets', newProject: 'Nouveau projet',
+    allChats: 'Toutes les discussions', chat: 'Discussion', agent: 'Agent', hero: 'Que fait-on ensemble ?', placeholder: 'Demandez à Astro',
+    agentPlaceholder: 'Une tâche pour Astro', thinking: 'Réflexion', search: 'Recherche', imageGen: "Génération d'images",
+    webdev: 'Développement web', settings: 'Paramètres', general: 'Général', usage: 'Utilisation', ui: 'Interface utilisateur', chats: 'Chats',
+    personalization: 'Personnalisation', account: 'Compte', about: 'À propos', theme: 'Thème', system: 'Système',
+    light: 'Clair', dark: 'Sombre', language: 'Langue', voice: 'Voix', all: 'Tout', image: 'Image', video: 'Vidéo',
+    document: 'Document', podcast: 'Podcast', searchChats: 'Rechercher des discussions', send: 'Envoyer', stop: 'Arrêter',
+    emptyCreations: 'Aucune création pour le moment', emptyCreationsSub: 'Ajoutez votre première œuvre créative pour constituer votre collection',
+    coderHero: 'Construisez quelque chose avec Astro', coderSub: 'Décrivez un site ou une application et Astro le codera en direct',
+    newChatInProject: 'Nouvelle discussion dans le projet', editProject: 'Modifier le projet', deleteProject: 'Supprimer le projet',
+    rename: 'Renommer', delete: 'Supprimer', signOut: 'Se déconnecter', copy: 'Copier', regenerate: 'Régénérer',
+    readAloud: 'Lecture à voix haute', like: "J'aime", dislike: "Je n'aime pas", saveDoc: 'Enregistrer comme document', thoughtProcess: 'Processus de réflexion',
+    thinkingDone: 'A réfléchi un moment', sources: 'Sources', editAccount: 'Modifier le compte', name: 'Nom',
+    profilePicture: 'Photo de profil', upload: 'Téléverser', remove: 'Retirer', save: 'Enregistrer', cancel: 'Annuler',
+    passwordMgmt: 'Gestion des mots de passe', resetPassword: 'Réinitialiser le mot de passe', accountMgmt: 'Gestion de compte',
+    deleteAccount: 'Supprimer le compte', autoTitle: 'Génération automatique des titres', autoCopy: 'Copie automatique de la réponse vers le presse-papiers',
+    pasteAsFile: 'Coller un grand texte en tant que fichier', memory: 'Mémoire', manage: 'Gérer', savedMemories: 'Mémoires enregistrées',
+    savedMemoriesDesc: 'Astro sauvegardera et référencera des souvenirs lors de ses réponses.',
+    convHistory: 'Historique de la conversation', convHistoryDesc: "Astro fera référence à la mémoire enregistrée lors de la génération des réponses.",
+    customize: 'Personnaliser Astro', cookies: 'Gérer les cookies', advanced: 'Avancé', webExtraction: 'Extraction web',
+    webExtractionDesc: "Spécialement conçu pour accéder à un lien donné et en extraire, résumer ou analyser du contenu spécifique.",
+    exportChats: 'Exporter toutes les discussions', deleteChats: 'Supprimer toutes les discussions', messages: 'Messages', images: 'Images',
+    tokens: 'Jetons', memoriesEmpty: 'Aucune mémoire enregistrée', nickname: 'Comment Astro doit-il vous appeler ?',
+    occupation: 'Que faites-vous dans la vie ?', aboutYou: "Autre chose qu'Astro devrait savoir sur vous ?",
+    traits: 'Quels traits Astro devrait-il avoir ?', extraInstructions: 'Instructions supplémentaires',
+    currentPassword: 'Mot de passe actuel', newPassword: 'Nouveau mot de passe', projectName: 'Nom du projet',
+    projectInstructions: 'Instructions du projet', create: 'Créer', confirm: 'Confirmer',
+    deleteChatQ: 'Supprimer cette discussion ?', deleteAccountQ: 'Cela supprime définitivement votre compte, vos discussions et créations. Continuer ?',
+    deleteAllChatsQ: 'Supprimer toutes les discussions ? Cette action est irréversible.', copied: 'Copié', saved: 'Enregistré',
+    chatExport: 'Exporter la discussion', version: 'Version', aboutText: "Astro est une plateforme d'assistant IA : discussion, tâches d'agent, génération d'images, développement web, documents et mémoire — le tout au même endroit."
+  },
+  ar: {
+    newChat: 'محادثة جديدة', myCreation: 'إبداعاتي', coder: 'المبرمج', projects: 'المشاريع', newProject: 'مشروع جديد',
+    allChats: 'كل المحادثات', chat: 'محادثة', agent: 'الوكيل', hero: 'ماذا سنفعل معًا؟', placeholder: 'اسأل Astro',
+    agentPlaceholder: 'مهمة لـ Astro', thinking: 'التفكير', search: 'بحث', imageGen: 'توليد الصور',
+    webdev: 'تطوير الويب', settings: 'الإعدادات', general: 'عام', usage: 'الاستخدام', ui: 'واجهة المستخدم', chats: 'المحادثات',
+    personalization: 'التخصيص', account: 'الحساب', about: 'حول', theme: 'المظهر', system: 'النظام',
+    light: 'فاتح', dark: 'داكن', language: 'اللغة', voice: 'الصوت', all: 'الكل', image: 'صور', video: 'فيديو',
+    document: 'مستند', podcast: 'بودكاست', searchChats: 'البحث في المحادثات', send: 'إرسال', stop: 'إيقاف',
+    emptyCreations: 'لا توجد إبداعات بعد', emptyCreationsSub: 'أضف عملك الإبداعي الأول لبناء مجموعتك',
+    coderHero: 'ابنِ شيئًا مع Astro', coderSub: 'صِف موقعًا أو تطبيقًا وسيقوم Astro ببرمجته مباشرة',
+    newChatInProject: 'محادثة جديدة في المشروع', editProject: 'تعديل المشروع', deleteProject: 'حذف المشروع',
+    rename: 'إعادة تسمية', delete: 'حذف', signOut: 'تسجيل الخروج', copy: 'نسخ', regenerate: 'إعادة التوليد',
+    readAloud: 'قراءة بصوت عالٍ', like: 'إعجاب', dislike: 'عدم إعجاب', saveDoc: 'حفظ كمستند', thoughtProcess: 'عملية التفكير',
+    thinkingDone: 'فكّر للحظة', sources: 'المصادر', editAccount: 'تعديل الحساب', name: 'الاسم',
+    profilePicture: 'صورة الملف الشخصي', upload: 'رفع', remove: 'إزالة', save: 'حفظ', cancel: 'إلغاء',
+    passwordMgmt: 'إدارة كلمات المرور', resetPassword: 'إعادة تعيين كلمة المرور', accountMgmt: 'إدارة الحساب',
+    deleteAccount: 'حذف الحساب', autoTitle: 'توليد العناوين تلقائيًا', autoCopy: 'نسخ الرد تلقائيًا إلى الحافظة',
+    pasteAsFile: 'لصق نص كبير كملف', memory: 'الذاكرة', manage: 'إدارة', savedMemories: 'الذكريات المحفوظة',
+    savedMemoriesDesc: 'سيحفظ Astro الذكريات ويرجع إليها في ردوده.',
+    convHistory: 'سجل المحادثة', convHistoryDesc: 'سيرجع Astro إلى الذاكرة المحفوظة عند توليد الردود.',
+    customize: 'تخصيص Astro', cookies: 'إدارة ملفات تعريف الارتباط', advanced: 'متقدم', webExtraction: 'استخراج الويب',
+    webExtractionDesc: 'مصمم للوصول إلى رابط معين واستخراج المحتوى أو تلخيصه أو تحليله.',
+    exportChats: 'تصدير كل المحادثات', deleteChats: 'حذف كل المحادثات', messages: 'الرسائل', images: 'الصور',
+    tokens: 'الرموز', memoriesEmpty: 'لا توجد ذكريات محفوظة', nickname: 'بماذا يجب أن يناديك Astro؟',
+    occupation: 'ماذا تعمل؟', aboutYou: 'أي شيء آخر يجب أن يعرفه Astro عنك؟',
+    traits: 'ما السمات التي يجب أن يتمتع بها Astro؟', extraInstructions: 'تعليمات إضافية',
+    currentPassword: 'كلمة المرور الحالية', newPassword: 'كلمة المرور الجديدة', projectName: 'اسم المشروع',
+    projectInstructions: 'تعليمات المشروع', create: 'إنشاء', confirm: 'تأكيد',
+    deleteChatQ: 'حذف هذه المحادثة؟', deleteAccountQ: 'سيؤدي هذا إلى حذف حسابك ومحادثاتك وإبداعاتك نهائيًا. متابعة؟',
+    deleteAllChatsQ: 'حذف كل المحادثات؟ لا يمكن التراجع عن هذا.', copied: 'تم النسخ', saved: 'تم الحفظ',
+    chatExport: 'تصدير المحادثة', version: 'الإصدار', aboutText: 'Astro منصة مساعد ذكاء اصطناعي: محادثة، مهام الوكيل، توليد الصور، تطوير الويب، المستندات والذاكرة — كل ذلك في مكان واحد.'
+  }
+};
+window.t = function (key) {
+  const lang = (window.APP && APP.me && APP.me.settings.language) || 'en';
+  return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key;
+};
+window.applyI18n = function () {
+  const lang = (window.APP && APP.me && APP.me.settings.language) || 'en';
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+};
